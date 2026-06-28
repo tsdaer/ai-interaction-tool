@@ -1,0 +1,29 @@
+[project]
+name = "ai-interaction-tool"
+version = "0.1.0"
+description = "A tool for AI interaction."
+readme = "README.md"
+authors = [
+    { name = "tsdaer", email = "2252381868@qq.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.138.1",
+    "httpx>=0.28.1",
+    "platformdirs>=4.10.0",
+    "pydantic-settings>=2.14.2",
+    "uvicorn[standard]>=0.49.0",
+]
+
+[project.scripts]
+ai-interaction-tool = "ai_interaction_tool.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+]
